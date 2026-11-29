@@ -1,0 +1,2 @@
+tex: tex.c
+	$(CC) kilo.c -o tex -Wall -Wextra -pedantic -std=c99
